@@ -1,5 +1,9 @@
 Tijdens de ontwerp fase, hebben wij een aantal wireflows op papier gemaakt. Denk hierbij ook dat wij verschillende UI states hebben geschetst.
 
 ## ⛔️ Error state & Loading State
-
+Error state & Loading state van Justin:  
+<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/loading-error-state.jpg?raw=true" width=" 400" alt="Wireflow Justin Error & Loading State">
+ 
 ## 📭 Empty state
+Error state & Loading state van Justin:  
+<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/empty-state.jpg?raw=true" width=" 400" alt="Wireflow Justin Error & Loading State">
