@@ -41,6 +41,7 @@ Studenten die op de HvA studeren en gebruik maken van de MijnHvA companion app.
 
 - Denk ook na over de responsiveness van de website. Deze moet zowel op mobiele schermen als op grotere schermen netjes en leesbaar tonen.
 
+[Figma Link](https://www.figma.com/file/xKeoqRHU91N7f1n43TCtV5/MijnHvA_design_Course_FrontEndDD?node-id=0%3A1)
 
 ## Gebruikers van het eindresultaat
 Studenten die op HvA zitten die met behulp van de MijnHvA companion app 
