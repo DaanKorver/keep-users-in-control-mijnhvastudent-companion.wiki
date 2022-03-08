@@ -14,4 +14,4 @@
 ## 🍿 Programma van Eisen (PvE)
 Na het opstellen van een aantal user stories, hebben wij een Programma van Eisen (PvE) opgesteld waarbij wij prioriteiten hebben opgesteld voor de user stories. 
 
-<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/programma-van-eisen.png?raw=true" alt="Programma van Eisen" width="500">
+<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/programma-van-eisen.png?raw=true" alt="Programma van Eisen" width="700">
