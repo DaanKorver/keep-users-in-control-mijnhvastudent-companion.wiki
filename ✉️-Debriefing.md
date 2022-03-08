@@ -30,7 +30,7 @@ Studenten die op de HvA studeren en gebruik maken van de MijnHvA companion app.
 
 ## Randvoorwaarden
 - Minimaal 1 sectie is uitgewerkt met behulp van de REST API.
--Wij zijn vrij om ons zelf uit te dagen.
+- Wij zijn vrij om ons zelf uit te dagen.
 > Voor Styling en vormgeving
 
 - Het is de bedoeling dat ook in de vormgeving te herkennen is dat deze “Over-MijnHvA-voor-studenten-site bij MijnHvA hoort. Laat de website qua stijl daarom aansluiten bij de vormgeving van MijnHvA.
