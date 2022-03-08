@@ -4,6 +4,7 @@
 - Als developer, wil ik informatie uit de Sharepoint in een REST API hebben, zodat ik deze informatie in de applicatie kan inladen.
 - Als developer, wil ik alle fases van de dev life cycle gedocumenteerd hebben, zodat ik mijn progressie kan bijhouden voor dit project.
 - Als developer wil ik een readme lezen, zodat ik weet hoe ik de applicatie kan installeren op mijn eigen device.
+- Als developer, wil ik een schematisch beeld zien te krijgen over de ERD, zodat ik weet hoe ik de API kan opzetten.
 
 ## 🐙 User Stories
 - Als gebruiker, wil ik dat de website responsive is, zodat ik de applicatie op verschillende apparaten kan gebruiken.
