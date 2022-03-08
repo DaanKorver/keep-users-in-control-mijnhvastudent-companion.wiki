@@ -1,7 +1,10 @@
 **Wij als team hebben een aantal user stories opgesteld om de functionaliteiten van onze webapp beter te visualiseren.**
 
 ## 🍎 Developer stories
-- Als developer, wil ik een endpoint die de teksten van de Sharepoint, zodat de informatie die in de Sharepoint staan, dynamisch worden ingeladen in de applicatie. 
+- Als developer, wil ik informatie uit de Sharepoint in een REST API hebben, zodat ik deze informatie in de applicatie kan inladen.
+- Als developer, wil ik alle fases van de dev life cycle gedocumenteerd hebben, zodat ik mijn progressie kan bijhouden voor dit project.
+- Als developer wil ik een readme lezen, zodat ik weet hoe ik de applicatie kan installeren op mijn eigen device.
 
 ## 🐙 User Stories
-- Als gebruiker, wil ik 
+- Als gebruiker, wil ik dat de website responsive is, zodat ik de applicatie op verschillende apparaten kan gebruiken.
+- Als gebruiker, wil ik door de applicatie navigeren, zodat ik informatie meer informatie kan vinden die ik nodig heb.
