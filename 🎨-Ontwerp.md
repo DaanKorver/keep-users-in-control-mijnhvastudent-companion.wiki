@@ -7,3 +7,5 @@ Error state & Loading state van Justin:
 ## 📭 Empty state
 Error state & Loading state van Justin:  
 <img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/empty-state.jpg?raw=true" width="600" alt="Wireflow Justin Error & Loading State">
+
+Na de ontwerpfase, zijn wij als team verder gegaan naar de bouwfase.
