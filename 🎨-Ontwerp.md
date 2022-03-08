@@ -3,6 +3,8 @@
 ## ⛔️ Error state & Loading State
 Error state & Loading state van Justin:  
 <img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/loading-error-state.jpg?raw=true" width="600" alt="Wireflow Justin Error & Loading State">
+
+<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/states.jpeg?raw=true" width="600" alt="Wireflow Daan Error & Loading State">
  
 ## 📭 Empty state
 Error state & Loading state van Justin:  
