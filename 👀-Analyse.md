@@ -8,4 +8,6 @@ Nadat wij de debriefing hebben opgestuurd naar Obe, zijn wij door gegaan naar de
 
 ## 🎈 Digitalisering
 
+<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/ERD.png" width=400 />
+
 Na de analyse fase, zijn wij verder gegaan naar de ontwerpfase.
