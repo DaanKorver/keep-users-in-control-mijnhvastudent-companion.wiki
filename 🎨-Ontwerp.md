@@ -1,4 +1,4 @@
-**Tijdens de ontwerp fase, hebben wij een aantal wireflows op papier gemaakt. Denk hierbij ook dat wij verschillende UI states hebben geschetst.**
+**Tijdens de ontwerp fase, hebben wij een aantal wireflows op papier gemaakt. Denk hierbij ook dat wij verschillende UI states hebben geschetst. Aangezien wij op het project van het vorige team moeten door ittereren, zijn er niet veel veranderingen aan het design.**
 
 ## ⛔️ Error state & Loading State
 Error state & Loading state van Justin:  
