@@ -13,6 +13,7 @@ Nadat wij de debriefing hebben opgestuurd naar Obe, zijn wij door gegaan naar de
 ## 🎸 Activity Diagram
 Ook hebben wij als team een activity diagram gemaakt. Een activity diagram weergeeft een activiteit van een gebruiker waarbij de gebruiker ook keuzes kan maken.
 
+Activity Diagram Justin:  
 <img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/activity-diagram-justin-schets.jpg?raw=true" width="600" alt="Activity Diagram Schets">
 
 Na de analyse fase, zijn wij verder gegaan naar de ontwerpfase.
