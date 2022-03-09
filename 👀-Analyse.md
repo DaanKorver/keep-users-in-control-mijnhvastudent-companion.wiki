@@ -10,16 +10,4 @@ Nadat wij de debriefing hebben opgestuurd naar Obe, zijn wij door gegaan naar de
 
 <img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/ERD.png" width=400 />
 
-## 🎸 Activity Diagram
-Ook hebben wij als team een activity diagram gemaakt. Een activity diagram weergeeft een activiteit van een gebruiker waarbij de gebruiker ook keuzes kan maken.
-
-### 📽 Activity Diagram Justin:  
-<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/activity-diagram-justin-schets.jpg?raw=true" width="600" alt="Activity Diagram Schets">
-
-### 🙊 Activity Diagram Daan: 
-<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/activity-diagram-justin-schets.jpg?raw=true" width="600" alt="Activity Diagram Schets"> 
-
-### 🎈 Digitalisering:  
-<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/activity-diagram-justin-schets.jpg?raw=true" width="600" alt="Activity Diagram Schets"> 
-
 Na de analyse fase, zijn wij verder gegaan naar de ontwerpfase.
