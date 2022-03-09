@@ -20,5 +20,6 @@ Ook hebben wij als team een activity diagram gemaakt. Een activity diagram weerg
 <img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/activity-diagram-justin-schets.jpg?raw=true" width="600" alt="Activity Diagram Schets"> 
 
 ### Digitalisering:  
+<img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/activity-diagram-justin-schets.jpg?raw=true" width="600" alt="Activity Diagram Schets"> 
 
 Na de analyse fase, zijn wij verder gegaan naar de ontwerpfase.
