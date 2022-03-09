@@ -1,4 +1,4 @@
-Nadat wij de debriefing hebben opgestuurd naar Obe, zijn wij door gegaan naar de analyse fase. Hierbij hebben wij geanalyseerd hoe de opstelling van de API eruit moet zien. Hierbij hebben wij dus een ERD geschetst met behulp van pen & papier. Vervolgens hebben wij samen naar deze 2 schetsen gekeken en hebben wij samen besloten om deze te digitaliseren. Met behulp van [✍️ draw.io](https://app.diagrams.net/), hebben wij deze gedigitaliseerd.
+Nadat wij de debriefing hebben opgestuurd naar Obe, zijn wij door gegaan naar de analyse fase. Hierbij hebben wij geanalyseerd hoe de opstelling van de API eruit moet zien. Hierbij hebben wij dus een ERD geschetst met behulp van pen & papier. Vervolgens hebben wij samen naar deze 2 schetsen gekeken en hebben wij samen besloten om deze te digitaliseren. Met behulp van [✍️ draw.io](https://app.diagrams.net/), hebben wij deze gedigitaliseerd. Ook hebben wij als team een activity diagram getekend met pen & papier vervolgens deze gedigitaliseerd.
 
 ## 🍎 ERD van Justin 
 <img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/erd-justin.jpg?raw=true" alt="ERD van Justin" width="400">
