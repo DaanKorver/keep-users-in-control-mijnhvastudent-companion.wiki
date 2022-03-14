@@ -13,3 +13,5 @@ De API is zeer scalable en kan gebruikt worden op meerdere manieren. [📚 API R
 Tijdens de bouwfase, hebben wij de code van het vorige project opgeschoond en opgedeeld in modules. Hierbij wordt de code makkelijker en overzichtelijker te lezen. 
 
 <img src="https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/blob/main/docs/file-directory.png?raw=true" width="600" alt="File Directory"> 
+
+Ook hebben wij een aantal [🖥 Code Conventions](https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/wiki/%F0%9F%92%BB-Code-conventies) opgesteld voor consistentie en leesbaarheid.
