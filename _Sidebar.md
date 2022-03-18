@@ -9,6 +9,6 @@
 [💻 Code conventies](https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/wiki/%F0%9F%92%BB-Code-conventies)  
 
 🧭 Navigeer door deze repository heen.  
-- [💻 Code](https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion)  
-- [📗 Issues](https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/issues)  
-- [📂 Github Projects](https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/projects/1)  
+[💻 Code](https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion)  
+[📗 Issues](https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/issues)  
+[📂 Github Projects](https://github.com/DaanKorver/keep-users-in-control-mijnhvastudent-companion/projects/1)  
